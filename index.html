@@ -41,9 +41,10 @@
         
         .video-player {
             width: 100%;
-            height: auto;
+            height: 450px;
             min-height: 400px;
             display: block;
+            border: none;
         }
         
         .video-description {
@@ -123,11 +124,13 @@
         </div>
         
         <div class="video-wrapper">
-            <!-- Your Synthesia video -->
-            <video class="video-player" controls preload="metadata">
-                <source src="./assets/PRISM_ AI Revenue Intelligence That Sees Risk Before You Do (1).mp4" type="video/mp4">
-                <p>Your browser doesn't support HTML5 video. Please <a href="./assets/PRISM_ AI Revenue Intelligence That Sees Risk Before You Do (1).mp4">download the video</a> to watch it.</p>
-            </video>
+            <!-- Synthesia hosted video -->
+            <iframe 
+                src="https://share.synthesia.io/44e87d1d-eb83-489a-83d6-5502ef03a7c0" 
+                class="video-player"
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
         </div>
         
         <div class="video-description">
